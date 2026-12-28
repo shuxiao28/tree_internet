@@ -1,0 +1,23 @@
+动态最小生成树与网络可靠性分析（第 17 题）
+
+一、图形界面
+  双击 mst_gui.exe。本目录已带 Qt 运行库和平台插件，不需要另装 Qt。
+  “示例图”默认加载 10 顶点、15 边、带二维坐标的示例网络。
+  界面功能：Prim/Kruskal 动画、次小生成树、桥边与割点、可靠性指标、
+  单边/单点故障修复、稀疏/稠密性能快速对比。
+
+二、命令行完整压测
+  在本目录打开命令提示符，运行：
+      mst_benchmark.exe --quick     （缩小规模，快速检查）
+      mst_benchmark.exe             （指导要求的完整三组实验）
+  结果会输出 benchmark_mst.csv 和 benchmark_dynamic.csv 到当前目录。
+
+三、其他程序
+  mst_demo.exe       控制台算法演示
+  test_core.exe      核心算法测试，输出 All core tests passed.
+  sample_graph.txt   示例图文件，可在界面中“打开图文件”；“保存图文件”会写出坐标和边
+
+四、性能数据
+  本目录附带完整实验的 CSV、汇总 benchmark_summary.md 和两张耗时曲线。
+  完整实验使用 Windows 11、MinGW-w64 g++ 13.1.0、-O2 编译。
+  动态修复加速比测试规模为 V=2000、E=10000。
